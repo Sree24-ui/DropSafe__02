@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DropSafe — Smart IV Monitoring for Healthcare</title>
+<meta name="description" content="Role-aware IV monitoring for nurses and administrators with realtime alerts, device control, authority transfer, and PDF reporting."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/landing.css"/>
+</head>
+<body>
+<nav id="navbar">
+  <div class="nav-inner container" style="max-width:none;padding:0">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2C12 2 5 9.5 5 14a7 7 0 0014 0C19 9.5 12 2 12 2z"/></svg></div>
+      <span class="logo-text">Drop<span>Safe</span></span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#roles">Roles</a>
+      <a class="nav-link" href="#reports">Reports</a>
+      <a class="btn btn-outline" href="access.html?mode=signin&role=nurse">Sign in</a>
+      <a class="btn btn-primary" href="access.html">Get started</a>
+    </div>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a class="mobile-link" href="#features">Features</a>
+  <a class="mobile-link" href="#roles">Roles</a>
+  <a class="mobile-link" href="#reports">Reports</a>
+  <a class="mobile-link" href="access.html">Get started</a>
+</div>
+
+<section id="hero">
+  <div class="hero-bg"><div class="hero-grid"></div><div class="hero-orb hero-orb-1"></div><div class="hero-orb hero-orb-2"></div></div>
+  <div class="container hero-content">
+    <div>
+      <div class="hero-badge"><div class="hero-badge-dot"></div><span>Role-aware healthcare IoT</span></div>
+      <h1 class="hero-h1">DropSafe</h1>
+      <p class="hero-sub">Realtime IV monitoring with separate nurse and admin dashboards, emergency authority transfer, patient analytics, and PDF-ready reporting for clinical review.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary btn-lg" href="access.html?mode=signin&role=nurse">Get started</a>
+        <a class="btn btn-outline btn-lg" href="access.html?mode=signin&role=admin">Admin sign in</a>
+        <a class="btn btn-outline btn-lg" href="portal.html?role=admin" onclick="sessionStorage.setItem('dropsafe_role','admin')">Open demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="hero-stat-val">2</span><span class="hero-stat-label">Role dashboards</span></div>
+        <div class="hero-stat"><span class="hero-stat-val">24/7</span><span class="hero-stat-label">Ward monitoring</span></div>
+        <div class="hero-stat"><span class="hero-stat-val">PDF</span><span class="hero-stat-label">Patient reports</span></div>
+        <div class="hero-stat"><span class="hero-stat-val">Live</span><span class="hero-stat-label">Alert feed</span></div>
+      </div>
+    </div>
+    <div class="hero-form-card">
+      <div class="platform-card">
+        <div class="platform-head"><span>Command Center</span><strong>Apollo Hospital, Pune</strong></div>
+        <div class="platform-screen">
+          <div class="platform-row critical"><span>Bay 2 · Bed 1</span><strong>Critical</strong></div>
+          <div class="platform-row normal"><span>Bay 3 · Bed 2</span><strong>Normal</strong></div>
+          <div class="platform-row warning"><span>Bay 4 · Bed 1</span><strong>Warning</strong></div>
+        </div>
+        <div class="platform-actions">
+          <a href="access.html?role=nurse&mode=signin">Nurse access</a>
+          <a href="access.html?role=admin&mode=signin">Admin access</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features" style="background:var(--off-white)">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:56px" class="reveal">
+      <span class="tag">Platform Features</span>
+      <h2 class="h-lg">Everything Your Ward<br><span class="grad">Needs in One Place</span></h2>
+      <p style="color:var(--text-secondary);font-size:17px;max-width:560px;margin:0 auto">Nurses get fast bedside monitoring. Admins get operations, staffing, reports, and export-ready patient data.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal"><div class="feature-icon">📊</div><h3 class="feature-title">Live Ward Dashboard</h3><p class="feature-desc">Color-coded bed cards, ETA, flow rate charts, and active alerts for every IV monitor.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">👩‍⚕️</div><h3 class="feature-title">Nurse Workspace</h3><p class="feature-desc">Nurses see assigned beds, patient status, notes, and urgent actions without admin clutter.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">🛡️</div><h3 class="feature-title">Admin Workspace</h3><p class="feature-desc">Admins manage all beds, devices, staff workload, emergency transfers, and ward analytics.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">📡</div><h3 class="feature-title">Device Management</h3><p class="feature-desc">Register DropSafe nodes, assign beds, configure patients, and reset demo data quickly.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">📄</div><h3 class="feature-title">PDF Reports</h3><p class="feature-desc">Export day, month, or year reports for one patient or the full ward.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">🔔</div><h3 class="feature-title">Smart Alerts</h3><p class="feature-desc">Warning and critical events are available in dashboard cards, notifications, and reports.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="roles">
+  <div class="container">
+    <div class="role-grid reveal">
+      <div><span class="tag">Nurse Dashboard</span><h2 class="h-lg">Focused bedside work</h2><p class="hero-sub">Assigned beds only, live IV status, notes, alerts, and emergency transfer visibility.</p><a class="btn btn-primary" href="access.html?role=nurse&mode=signin">Enter as nurse</a></div>
+      <div><span class="tag">Admin Dashboard</span><h2 class="h-lg">Full ward command</h2><p class="hero-sub">All patients, staff workload, role switching, device controls, and patient report exports.</p><a class="btn btn-outline" href="access.html?role=admin&mode=signin">Enter as admin</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reports" style="background:var(--off-white)">
+  <div class="container report-band reveal">
+    <div><span class="tag">Clinical Reports</span><h2 class="h-lg">Download patient data as PDF</h2><p style="color:var(--text-secondary);font-size:17px;line-height:1.72">Admins can choose daily, monthly, or yearly windows and export one patient or all patients for analysis.</p></div>
+    <a class="btn btn-primary btn-lg" href="access.html?role=admin&mode=signin">Start admin report</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="logo" style="margin-bottom:16px"><div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2C12 2 5 9.5 5 14a7 7 0 0014 0C19 9.5 12 2 12 2z"/></svg></div><span class="logo-text" style="color:white">Drop<span style="color:var(--sky-light)">Safe</span></span></div><p style="font-size:14px;line-height:1.7;max-width:300px">Smart IV monitoring that protects patients and gives teams a calmer way to run the ward.</p></div>
+      <div><div style="font-family:var(--ff-d);font-size:13px;font-weight:700;color:white;margin-bottom:16px">Access</div><a class="footer-link" href="access.html">Get started</a><a class="footer-link" href="access.html?role=nurse&mode=signin">Nurse sign in</a><a class="footer-link" href="access.html?role=admin&mode=signin">Admin sign in</a></div>
+      <div><div style="font-family:var(--ff-d);font-size:13px;font-weight:700;color:white;margin-bottom:16px">Contact</div><a class="footer-link" href="mailto:hello@dropsafe.health">hello@dropsafe.health</a><a class="footer-link" href="#">Pune, Maharashtra</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 DropSafe Technologies Pvt. Ltd.</span><span>Made with care in Pune, India</span></div>
+  </div>
+</footer>
+<script src="assets/js/landing.js"></script>
+</body>
+</html>
